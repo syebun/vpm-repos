@@ -1,7 +1,7 @@
 {
     "name":"Syebun VPM Packages",
     "id":"jp.syebun.vpm",
-    "url":"https://syebun.github.io/vpm-repository/index.json",
+    "url":"https://syebun.github.io/vpm-repos/index.json",
     "author":{
         "name": "syebun",
         "url": "https://github.com/syebun",
@@ -9,12 +9,12 @@
     },
     "description":"VPM packages of VRChat",
     "infoLink":{
-        "url":"https://github.com/syebun/vpm-repository",
+        "url":"https://github.com/syebun/vpm-repos",
         "text":"View on GitHub"
     },
     "bannerUrl":"banner.png",
     "githubRepos":[
-        "syebun/ft-animation-editor"
+        "syebun/FTAnimationEditor"
     ],
     "packages":[]
 }
