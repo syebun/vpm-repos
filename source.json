@@ -14,7 +14,8 @@
     },
     "bannerUrl":"banner.png",
     "githubRepos":[
-        "syebun/FTAnimationEditor"
+        "syebun/FTAnimationEditor",
+        "syebun/FBXPatchManager"
     ],
     "packages":[]
 }
